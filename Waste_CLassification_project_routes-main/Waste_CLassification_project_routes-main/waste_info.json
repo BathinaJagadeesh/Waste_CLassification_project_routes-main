@@ -1,0 +1,76 @@
+
+
+{
+  "Cardboard": [
+    "<p>Cardboard waste includes packaging boxes, cartons, and other thick paperboard materials.</p>",
+    "CwVYgQ25tmY",
+    "Al0Ayn1fkgw",
+    "Flatten boxes before recycling.",
+    "New Cardboard, Paper Products",
+    70
+  ],
+  "Food Organics": [
+    "<p>Organic waste includes food scraps, vegetable peels, and other biodegradable waste.</p>",
+    "dRXNo7Ieky8",
+    "_K25WjjCBuw",
+    "Start a compost bin!",
+    "Compost, Soil Amendment",
+    0
+  ],
+  "Glass": [
+    "<p>Glass waste includes bottles, jars, and broken glass containers.</p>",
+    "6R8YObQbE88",
+    "18oxQkP4qQ0",
+    "Glass is infinitely recyclable!",
+    "New Bottles, Fiberglass",
+    30
+  ],
+  "Metal": [
+    "<p>Metal waste includes aluminum cans, tin containers, and other metal scraps.</p>",
+    "w5fkIoenlEc",
+    "_ErocQ2S080",
+    "Recycle all metal cans.",
+    "New Cans, Car Parts",
+    95
+  ],
+  "Miscellaneous Trash": [
+    "<p>Miscellaneous trash includes non-recyclable or contaminated items like dirty tissues, sanitary products, and mixed waste.</p>",
+    "cNPEH0GOhRw",
+    "Fex-wvrOZf4",
+    "Dispose of properly to avoid contamination.",
+    "Landfill",
+    0
+  ],
+  "Paper": [
+    "<p>Paper waste includes newspapers, notebooks, magazines, and flyers.</p>",
+    "jAqVxsEgWIM",
+    "7mn9RhxS8kg",
+    "Go digital with bills.",
+    "New Paper, Insulation",
+    60
+  ],
+  "Plastic": [
+    "<p>Plastic waste includes bottles, containers, bags, and packaging materials.</p>",
+    "zO3jFKiqmHo",
+    "JmXf0JgiLTw",
+    "Use reusable bottles/bags.",
+    "Fleece, Furniture",
+    88
+  ],
+  "Textile Trash": [
+    "<p>Textile waste includes old clothes, fabric scraps, and worn-out garments.</p>",
+    "i-Pm9r2CqDU",
+    "YvBS6qagQdE",
+    "Donate or repurpose.",
+    "Rags, Insulation",
+    0
+  ],
+  "Vegetation": [
+    "<p>Vegetation waste includes grass clippings, branches, leaves, and yard trimmings.</p>",
+    "NlmI80qzRlk",
+    "dgGoAscuc74",
+    "Compost garden waste when possible.",
+    "Mulch, Compost",
+    0
+  ]
+}
